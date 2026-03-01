@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: transparent;
+  --foreground: #171717;
+  /* Opaque modal overlay and background so content behind is not visible */
+  --modal-overlay: rgba(0, 20, 40, 0.95);
+  --modal-bg: #0d4a6e;
+  --modal-border: rgba(103, 232, 249, 0.55);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.font-bubbly {
+  font-family: var(--font-fredoka), system-ui, sans-serif;
+}
+
+/* Shared onboarding modal dimensions — same size for briefing, tutorial, and complete */
+.onboarding-modal {
+  min-height: 70vh;
+  height: 70vh;
+  max-width: 40rem; /* wider for laptop */
+  width: 100%;
+}
+
+/* Gameplay challenge modal — fixed size; same as player-turn flash for consistency */
+.game-modal {
+  min-height: 480px;
+  height: 480px;
+  width: 100%;
+  min-width: 32rem;
+  max-width: 40rem;
+}
